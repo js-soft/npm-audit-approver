@@ -13,8 +13,8 @@
         "test": "node --import tsx --test src/*.test.ts"
     },
     "devDependencies": {
-        "@types/node": "26.6.6",
-        "better-npm-audit": "4.2.1",
+        "@types/node": "26.6.11",
+        "better-npm-audit": "4.2.2",
         "tsx": "4.23.15",
         "typescript": "7.0.2"
     },
