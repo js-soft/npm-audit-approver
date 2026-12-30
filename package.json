@@ -14,7 +14,7 @@
     },
     "devDependencies": {
         "@types/node": "26.6.12",
-        "better-npm-audit": "4.2.2",
+        "better-npm-audit": "4.2.3",
         "tsx": "4.23.16",
         "typescript": "7.1.2"
     },
